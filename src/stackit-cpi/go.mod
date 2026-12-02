@@ -3,7 +3,7 @@ module github.com/stackitcloud/stackit-cpi
 go 1.27.4
 
 require (
-	github.com/cloudfoundry/bosh-agent/v2 v2.930.0
+	github.com/cloudfoundry/bosh-agent/v2 v2.931.0
 	github.com/google/uuid v1.6.0
 	github.com/onsi/ginkgo/v2 v2.34.0
 	github.com/onsi/gomega v1.44.0
@@ -16,13 +16,13 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/clock v1.97.0 // indirect
+	code.cloudfoundry.org/clock v1.98.0 // indirect
 	code.cloudfoundry.org/tlsconfig v0.69.0 // indirect
 	github.com/BurntSushi/toml v1.6.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmatcuk/doublestar v1.3.4 // indirect
 	github.com/charlievieth/fs v0.0.3 // indirect
-	github.com/cloudfoundry/bosh-utils v0.0.676 // indirect
+	github.com/cloudfoundry/bosh-utils v0.0.678 // indirect
 	github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 // indirect
 	github.com/cloudfoundry/gosigar v1.3.133 // indirect
 	github.com/cloudfoundry/socks5-proxy v0.2.198 // indirect
@@ -40,7 +40,7 @@ require (
 	github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d // indirect
 	github.com/stackitcloud/stackit-sdk-go/services/resourcemanager v0.26.1 // indirect
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb // indirect
-	golang.org/x/exp/typeparams v0.0.0-20261120182113-8801fbdfac81 // indirect
+	golang.org/x/exp/typeparams v0.0.0-20261128033645-f63ec7c7eed0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
